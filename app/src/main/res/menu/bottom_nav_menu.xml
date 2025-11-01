@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/feedback"
+        android:icon="@drawable/ic_feedback"
+        android:title="Обратная связь"/>
+
+    <item
+        android:id="@+id/test"
+        android:icon="@drawable/ic_test"
+        android:title="Тестирование"/>
+
+    <item
+        android:id="@+id/notifications"
+        android:icon="@drawable/ic_notifications"
+        android:title="Уведомления"/>
+</menu>

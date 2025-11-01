@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="@color/white"
+    android:gravity="center">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Уведомления"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:textColor="@color/purple_700"
+        android:layout_marginBottom="50dp"
+        android:layout_marginTop="20dp" />
+
+
+    <ImageButton
+        android:id="@+id/btnSendNotification"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:background="@drawable/circle_button_ripple"
+        android:src="@drawable/ic_notifications_bell"
+        android:scaleType="centerInside"
+        android:padding="25dp"
+        android:contentDescription="Отправить уведомление" />
+</LinearLayout>
